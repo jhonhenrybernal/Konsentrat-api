@@ -1,0 +1,58 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+
+# =========================
+# Eclipse / m2e
+# =========================
+.project
+.classpath
+.settings/
+.factorypath
+
+# =========================
+# Java / Maven
+# =========================
+target/
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+
+
+# =========================
+# Logs
+# =========================
+*.log
+
+
+# =========================
+# Secrets / config local (NO subir)
+# =========================
+src/main/resources/application.properties
+src/main/resources/application-local.properties
+*.env
